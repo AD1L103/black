@@ -1,3 +1,4 @@
+/*
 
 public class Paint {
     String name;
@@ -13,3 +14,4 @@ public class Paint {
     }
 
 }
+*/

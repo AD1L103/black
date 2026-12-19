@@ -1,18 +1,32 @@
-/*
+
 public class Student {
     String name;
     int age;
     String group;
-    public Student(){
 
+    public Student(String name, int age, String group){
+        this.age=age;
+        this.group=group;
     }
-    public Student(String name1 , int age1 , String group1){
-        name = name1;
-        age= age1;
-        group = group1;
+    public Student(String name , int age){
+        this.name=name;
+        this.age=age;
+        this.group="SE-0000";
     }
-    public Student(String name2, int age2){
-        name = name2;
-        age = age2;
+    public void toStudy(){
+        System.out.println(this.name +"is Studying");
     }
-}*/
+    public void setName(String name){
+        this.name=name;
+    }
+    public String getName(){
+        return this.name;
+    }
+    public void setAge(int age){
+        this.age=age;
+    }
+    public int getAge(){
+        return this.age;
+    }
+
+}
